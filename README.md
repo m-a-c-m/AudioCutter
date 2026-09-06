@@ -1,6 +1,6 @@
-# ✂️ Audio Cutter — Cortador de audio en el navegador
+# Audio Cutter — Free Online Tool
 
-**Free Audio Cutter.** Trim MP3, WAV, OGG, FLAC, M4A and AAC files directly in the browser, with a fast copy mode and a precise re-encode mode, powered by FFmpeg.wasm. No sign-up, no ads, 100% client-side.
+**Audio Cutter.** Trim MP3, WAV, OGG, FLAC or M4A by exact seconds. Fast mode with no re-encode. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/audio-cutter](https://miguelacm.es/tools/audio-cutter)
 
@@ -13,13 +13,9 @@
 
 ## ✨ Features
 
-- **Copia o preciso / Copy or precise:** fast lossless copy mode or exact-cut re-encode mode
-- **6 formatos / 6 formats:** MP3, WAV, OGG, FLAC, M4A, AAC
-- **Control preciso / Precise control:** start/end via sliders or exact seconds
-- **FFmpeg.wasm:** real audio processing running entirely client-side
-- **Sin servidor / Zero server:** Everything runs in the browser — nothing is ever uploaded
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **✂️ Exact trim:** Cut by seconds with start and end previews.
+- **⚡ No re-encode:** Stream copy keeps the original quality and is instant.
+- **🔒 100% private:** Audio is processed locally with FFmpeg.wasm.
 
 ---
 
@@ -45,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-cutter
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/audio-cutter"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Cortador de Audio Online Gratis — Recorta MP3, WAV y Más — miguelacm.es"
+  title="Audio Cutter — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -62,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-cutter
 
 ```html
 <a href="https://miguelacm.es/tools/audio-cutter" target="_blank" rel="noopener">
-  Cortador de audio gratis por MACM
+  Audio Cutter — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,11 +68,12 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/audio-cutter
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
-| [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) | 0.12 | Audio processing (WASM, in-browser) |
+| `@ffmpeg/ffmpeg` | — | Core logic |
+| `@ffmpeg/util` | — | Core logic |
 
 ---
 
